@@ -1,0 +1,22 @@
+{
+  "Logging": {
+    "LogLevel": {
+      "Default": "Debug"
+    }
+  },
+  "ConnectionStrings": {
+    "DefaultConnection": "Host=localhost;Port=5432;Database=assignment_submission_db;Username=postgres;Password=CHANGE_ME"
+  },
+  "Jwt": {
+    "Key": "CHANGE_ME_use_a_random_32+_character_secret_for_local_dev_only",
+    "Issuer": "AssignmentSubmissionSystem",
+    "Audience": "AssignmentSubmissionSystem",
+    "ExpiryMinutes": 120
+  },
+  "Frontend": {
+    "Origin": "http://localhost:3000"
+  },
+  "Storage": {
+    "UploadsPath": "uploads"
+  }
+}
