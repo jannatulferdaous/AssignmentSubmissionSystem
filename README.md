@@ -167,7 +167,7 @@ Uses EF Core's InMemory provider (a fresh isolated database per test — no Post
 ## Known Limitations
 - Backend tests are controller-level tests against an in-memory database, not full HTTP integration tests via `WebApplicationFactory` — a reasonable scope tradeoff; a natural next addition.
 - No frontend automated tests in this submission (backend testing was the brief's explicit requirement); the frontend was built with the same business rules mirrored client-side for UX.
-- No password-reset/change-password flow — out of scope per the brief, Admin sets initial passwords.
+- No password-reset/change-password flow —  Admin sets initial passwords.
 - Uploaded files are stored on local disk, not cloud storage (see Assumptions).
-- No pagination or advanced filtering — explicitly listed as optional in the brief.
-- No Docker configuration included — explicitly listed as optional in the brief.
+- No pagination or advanced filtering.
+- No Docker configuration included. 
